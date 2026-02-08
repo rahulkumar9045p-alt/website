@@ -20,21 +20,26 @@ A full-stack e-commerce website with admin panel built with Node.js, Express, an
 
 ## Requirements
 
-- Node.js (v14+)
-- PostgreSQL (local server)
-- npm or yarn
+- Node.js (v14+) ✅ **Already Installed**
+- PostgreSQL (local server) ⚠️ **NEEDS INSTALLATION** - See [POSTGRESQL_SETUP.md](POSTGRESQL_SETUP.md)
+- npm or yarn ✅ **Already Installed**
 
 ## Installation
 
-1. **Clone the repository:**
+1. **Install PostgreSQL:** 
+   - See [POSTGRESQL_SETUP.md](POSTGRESQL_SETUP.md) for detailed instructions
+   - Create local PostgreSQL database: `cutegoods_db`
+
+2. **Clone the repository:**
 ```bash
 cd website
 ```
 
-2. **Install dependencies:**
+3. **Install dependencies:**
 ```bash
 npm install
 ```
+(Already completed! All 145+ packages installed)
 
 3. **Setup PostgreSQL Database:**
    - Create a local PostgreSQL database: `cutegoods_db`
