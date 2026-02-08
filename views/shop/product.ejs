@@ -164,7 +164,7 @@
             <input type="number" id="quantity" name="quantity" min="1" max="<%= product.stock %>" value="1">
           </div>
 
-          <button class="btn" onclick="addToCart(<%= product.id %>)">Add to Cart</button>
+          <button class="btn" onclick="addToCart('<%= product.id %>')">Add to Cart</button>
         <% } else { %>
           <div style="padding: 1rem; background: #fff3cd; border-radius: 4px; color: #856404;">
             <a href="/auth/login" style="text-decoration: none; color: #e91e63;">Please login</a> to add to cart
